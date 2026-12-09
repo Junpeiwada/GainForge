@@ -14,7 +14,7 @@ HDR ゲインマップ付き JPEG を、ゲインマップを保持したまま 
 
 ## ダウンロード / インストール
 
-**[GainForge 公式サイト](https://junpeiwada.github.io/GainForge/)** からダウンロードできます。
+**[GainForge 公式サイト](https://junpeiwada.com/GainForge/)** からダウンロードできます。
 ブラウザの言語設定に応じて日本語 / 英語で表示されます。
 
 手順の概要（詳細はサイト参照）:
